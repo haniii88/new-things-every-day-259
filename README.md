@@ -1,2 +1,40 @@
-# new-things-every-day-259
-Description: A JavaScript utility that analyzes daily product returns and calculates the return rate, accepted returns, and rejected returns.
+function dailyLog251() {
+  const returns = [
+    "accepted",
+    "rejected",
+    "accepted",
+    "pending",
+    "accepted",
+    "rejected",
+    "pending",
+    "accepted",
+    "accepted",
+    "rejected"
+  ];
+
+  const total = returns.length;
+
+  const accepted = returns.filter(
+    status => status === "accepted"
+  ).length;
+
+  const rejected = returns.filter(
+    status => status === "rejected"
+  ).length;
+
+  const pending = returns.filter(
+    status => status === "pending"
+  ).length;
+
+  console.log("Daily Product Returns Report");
+  console.log("----------------------------");
+  console.log(`Total Returns: ${total}`);
+  console.log(`Accepted: ${accepted}`);
+  console.log(`Rejected: ${rejected}`);
+  console.log(`Pending: ${pending}`);
+  console.log(
+    `Acceptance Rate: ${(accepted / total * 100).toFixed(1)}%`
+  );
+}
+
+dailyLog251();
